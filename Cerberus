@@ -1,0 +1,5 @@
+cp /sdcard/Download/install_cerberus.sh ./
+cp /sdcard/Download/cerberus_installer.sh ./
+cp /sdcard/Download/README.md ./
+cp /sdcard/Download/LICENSE ./
+cp /sdcard/Download/.gitignore ./
